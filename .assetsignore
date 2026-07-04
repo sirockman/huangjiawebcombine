@@ -1,0 +1,12 @@
+.git
+.git/**
+.wrangler
+.wrangler/**
+.DS_Store
+.gitignore
+.assetsignore
+wrangler.toml
+README.md
+dev_server.py
+node_modules
+node_modules/**
